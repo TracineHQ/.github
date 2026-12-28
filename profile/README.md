@@ -22,7 +22,6 @@ The convo plugin drives the `convo` CLI, so install that too: `pipx install trac
 | [guard](https://github.com/TracineHQ/guard) | Safety hooks for Claude Code. Catches `rm -rf`, force-pushes and edits to protected files, and writes every decision to a JSONL log you can query. Pure Python stdlib. | Available |
 | [convo](https://github.com/TracineHQ/convo) | Session analytics for Claude Code. Indexes your session logs into SQLite for full-text search, tool-call analytics and session inspection. Pure Python stdlib. | Available |
 | [eval-kit](https://github.com/TracineHQ/eval-kit) | Eval statistics for Claude Code. Sizes the runs before you test, picks Welch's or a paired t-test, and says "can't tell yet" when the data can't support a call. Zero-dependency JS and a scipy-backed Python twin, cross-validated in CI. | Beta |
-| triage | Planned: LLM-assisted triage for static analysis findings. Not built yet. | Coming soon |
 
 ### Why
 
